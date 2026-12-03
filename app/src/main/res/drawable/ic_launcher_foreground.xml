@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Shield Glow / Rim -->
+    <path
+        android:pathData="M54,20 L80,31 L80,53 C80,71.5 68.8,84.8 54,90 C39.2,84.8 28,71.5 28,53 L28,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="20"
+                android:endX="80"
+                android:endY="90"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#F43F5E" />
+                <item android:offset="0.5" android:color="#6366F1" />
+                <item android:offset="1.0" android:color="#06B6D4" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Dark Core Shield -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M54,24.5 L76,34 L76,53 C76,68.8 66.4,80.4 54,85.2 C41.6,80.4 32,68.8 32,53 L32,34 Z" />
+
+    <!-- Lock Shackle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M45,49 L45,42 C45,37 49,33 54,33 C59,33 63,37 63,42 L63,49" />
+
+    <!-- Lock Body -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M43,48 L65,48 C66.7,48 68,49.3 68,51 L68,67 C68,68.7 66.7,70 65,70 L43,70 C41.3,70 40,68.7 40,67 L40,51 C40,49.3 41.3,48 43,48 Z" />
+
+    <!-- Keyhole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,55.5 m-2.6,0 a2.6,2.6 0,1 1,5.2 0 a2.6,2.6 0,1 1,-5.2 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.7,57.5 L55.3,57.5 L56,64.5 L52,64.5 Z" />
+</vector>

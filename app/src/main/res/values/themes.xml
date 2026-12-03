@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.IronLock" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary_indigo</item>
+        <item name="android:statusBarColor">@color/bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/bg_obsidian</item>
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+    </style>
+
+    <style name="Theme.IronLock.Blocked" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/bg_obsidian</item>
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+    </style>
+</resources>

@@ -1,0 +1,40 @@
+# Gradle / build output
+.gradle/
+build/
+/app/build/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local machine config (SDK path) - never commit
+local.properties
+
+# Local toolchain (Android SDK, Gradle distribution) downloaded by scripts/setup-cli
+.toolchain/
+
+# IDE
+*.iml
+.idea/
+.vscode/settings.json
+VSWorkspaceSettings.json
+.vs/
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+keystore.properties
+secrets.properties
+google-services.json
+.env
+
+# APKs / bundles
+*.apk
+*.aab
+*.ap_
+output-metadata.json
+
+# OS
+.DS_Store
+Thumbs.db

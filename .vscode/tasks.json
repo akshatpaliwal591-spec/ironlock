@@ -1,0 +1,77 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "IronLock: 1. Setup CLI Toolchain (No Android Studio)",
+            "type": "shell",
+            "windows": {
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/setup-cli.ps1"]
+            },
+            "linux": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/setup-cli.sh"]
+            },
+            "osx": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/setup-cli.sh"]
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "IronLock: 2. Build Debug APK",
+            "type": "shell",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "windows": {
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/build-apk.ps1"]
+            },
+            "linux": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/build-apk.sh"]
+            },
+            "osx": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/build-apk.sh"]
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "IronLock: 3. Build + Install + Launch on Phone (ADB)",
+            "type": "shell",
+            "windows": {
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/build-apk.ps1", "-Install"]
+            },
+            "linux": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/build-apk.sh", "--install"]
+            },
+            "osx": {
+                "command": "bash",
+                "args": ["${workspaceFolder}/scripts/build-apk.sh", "--install"]
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "IronLock: 4. Lock Device Admin via ADB (Extra Hardening)",
+            "type": "shell",
+            "windows": {
+                "command": "${workspaceFolder}/.toolchain/android-sdk/platform-tools/adb.exe",
+                "args": ["shell", "dpm", "set-active-admin", "com.ironlock.blocker/.admin.LockDeviceAdminReceiver"]
+            },
+            "linux": {
+                "command": "${workspaceFolder}/.toolchain/android-sdk/platform-tools/adb",
+                "args": ["shell", "dpm", "set-active-admin", "com.ironlock.blocker/.admin.LockDeviceAdminReceiver"]
+            },
+            "osx": {
+                "command": "${workspaceFolder}/.toolchain/android-sdk/platform-tools/adb",
+                "args": ["shell", "dpm", "set-active-admin", "com.ironlock.blocker/.admin.LockDeviceAdminReceiver"]
+            },
+            "problemMatcher": []
+        }
+    ]
+}

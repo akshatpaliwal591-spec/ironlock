@@ -1,0 +1,1 @@
+# IronLock ProGuard rules
