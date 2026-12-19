@@ -38,3 +38,6 @@ output-metadata.json
 # OS
 .DS_Store
 Thumbs.db
+
+# IronLock for Windows build output
+windows/bin/
